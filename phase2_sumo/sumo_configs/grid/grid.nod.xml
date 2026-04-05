@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nodes>
+  <node id="TL0" x="0" y="550" type="traffic_light"/>
+  <node id="TL1" x="550" y="550" type="traffic_light"/>
+  <node id="TL2" x="1100" y="550" type="traffic_light"/>
+  <node id="TL3" x="0" y="0" type="traffic_light"/>
+  <node id="TL4" x="550" y="0" type="traffic_light"/>
+  <node id="TL5" x="1100" y="0" type="traffic_light"/>
+  <node id="ext_bottom_0" x="0" y="-200" type="priority"/>
+  <node id="ext_bottom_1" x="550" y="-200" type="priority"/>
+  <node id="ext_bottom_2" x="1100" y="-200" type="priority"/>
+  <node id="ext_left_0" x="-200" y="550" type="priority"/>
+  <node id="ext_right_0" x="1300" y="550" type="priority"/>
+  <node id="ext_left_1" x="-200" y="0" type="priority"/>
+  <node id="ext_right_1" x="1300" y="0" type="priority"/>
+</nodes>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+  <edge id="eTL0_TL1" from="TL0" to="TL1" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL1_TL0" from="TL1" to="TL0" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL1_TL2" from="TL1" to="TL2" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL2_TL1" from="TL2" to="TL1" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL3_TL4" from="TL3" to="TL4" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL4_TL3" from="TL4" to="TL3" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL4_TL5" from="TL4" to="TL5" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL5_TL4" from="TL5" to="TL4" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL0_TL3" from="TL0" to="TL3" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL3_TL0" from="TL3" to="TL0" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL1_TL4" from="TL1" to="TL4" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL4_TL1" from="TL4" to="TL1" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL2_TL5" from="TL2" to="TL5" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL5_TL2" from="TL5" to="TL2" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eext_bottom_0_TL3" from="ext_bottom_0" to="TL3" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL3_ext_bottom_0" from="TL3" to="ext_bottom_0" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eext_bottom_1_TL4" from="ext_bottom_1" to="TL4" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL4_ext_bottom_1" from="TL4" to="ext_bottom_1" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eext_bottom_2_TL5" from="ext_bottom_2" to="TL5" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL5_ext_bottom_2" from="TL5" to="ext_bottom_2" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eext_left_0_TL0" from="ext_left_0" to="TL0" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL0_ext_left_0" from="TL0" to="ext_left_0" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eext_right_0_TL2" from="ext_right_0" to="TL2" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL2_ext_right_0" from="TL2" to="ext_right_0" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eext_left_1_TL3" from="ext_left_1" to="TL3" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL3_ext_left_1" from="TL3" to="ext_left_1" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eext_right_1_TL5" from="ext_right_1" to="TL5" numLanes="2" speed="13.89" priority="-1"/>
+  <edge id="eTL5_ext_right_1" from="TL5" to="ext_right_1" numLanes="2" speed="13.89" priority="-1"/>
+</edges>

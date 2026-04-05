@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <input>
+    <net-file value="grid.net.xml"/>
+    <route-files value="grid_high_test.rou.xml"/>
+    <gui-settings-file value="gui-settings.xml"/>
+  </input>
+  <time>
+    <begin value="0"/>
+    <end value="600"/>
+    <step-length value="1"/>
+  </time>
+  <processing>
+    <ignore-route-errors value="true"/>
+  </processing>
+  <report>
+    <verbose value="false"/>
+    <no-step-log value="true"/>
+  </report>
+</configuration>

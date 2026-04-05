@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+  <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5.0" minGap="2.5" maxSpeed="13.89" vClass="passenger" guiShape="passenger"/>
+  <vType id="ambulance" accel="3.0" decel="5.0" sigma="0.5" length="6.5" minGap="2.5" maxSpeed="20.0" vClass="emergency" guiShape="emergency"/>
+  <vType id="firetruck" accel="2.0" decel="4.0" sigma="0.5" length="8.0" minGap="2.5" maxSpeed="18.0" vClass="emergency" guiShape="truck"/>
+  <vType id="police" accel="3.5" decel="5.5" sigma="0.5" length="5.0" minGap="2.5" maxSpeed="22.0" vClass="emergency" guiShape="police"/>
+
+  <route id="r_WE_top" edges="eext_left_0_TL0 eTL0_TL1 eTL1_TL2 eTL2_ext_right_0"/>
+  <route id="r_EW_top" edges="eext_right_0_TL2 eTL2_TL1 eTL1_TL0 eTL0_ext_left_0"/>
+  <route id="r_WE_bot" edges="eext_left_1_TL3 eTL3_TL4 eTL4_TL5 eTL5_ext_right_1"/>
+  <route id="r_EW_bot" edges="eext_right_1_TL5 eTL5_TL4 eTL4_TL3 eTL3_ext_left_1"/>
+  <route id="r_SN_left" edges="eext_bottom_0_TL3 eTL3_TL0 eTL0_ext_left_0"/>
+  <route id="r_SN_right" edges="eext_bottom_2_TL5 eTL5_TL2 eTL2_ext_right_0"/>
+  <route id="r_SN_mid_W" edges="eext_bottom_1_TL4 eTL4_TL1 eTL1_TL0 eTL0_ext_left_0"/>
+  <route id="r_SN_mid_E" edges="eext_bottom_1_TL4 eTL4_TL1 eTL1_TL2 eTL2_ext_right_0"/>
+  <route id="r_NS_left" edges="eext_left_0_TL0 eTL0_TL3 eTL3_ext_bottom_0"/>
+  <route id="r_NS_right" edges="eext_right_0_TL2 eTL2_TL5 eTL5_ext_bottom_2"/>
+  <route id="r_NS_mid_W" edges="eext_left_0_TL0 eTL0_TL1 eTL1_TL4 eTL4_ext_bottom_1"/>
+
+  <vehicle id="tv0" type="car" route="r_NS_left" depart="5.03"/>
+  <vehicle id="tv1" type="car" route="r_NS_mid_W" depart="8.69"/>
+  <vehicle id="tv2" type="firetruck" route="r_SN_right" depart="17.65"/>
+  <vehicle id="tv3" type="car" route="r_EW_bot" depart="31.61"/>
+  <vehicle id="tv4" type="car" route="r_WE_bot" depart="36.26"/>
+  <vehicle id="tv5" type="car" route="r_NS_mid_W" depart="44.35"/>
+  <vehicle id="tv6" type="car" route="r_NS_left" depart="49.92"/>
+  <vehicle id="tv7" type="car" route="r_WE_bot" depart="53.87"/>
+  <vehicle id="tv8" type="car" route="r_NS_left" depart="57.43"/>
+  <vehicle id="tv9" type="car" route="r_WE_bot" depart="59.40"/>
+  <vehicle id="tv10" type="police" route="r_NS_mid_W" depart="73.83"/>
+  <vehicle id="tv11" type="car" route="r_NS_left" depart="76.79"/>
+  <vehicle id="tv12" type="car" route="r_SN_mid_E" depart="80.45"/>
+  <vehicle id="tv13" type="car" route="r_EW_bot" depart="82.87"/>
+  <vehicle id="tv14" type="police" route="r_SN_right" depart="86.28"/>
+  <vehicle id="tv15" type="car" route="r_WE_top" depart="89.97"/>
+  <vehicle id="tv16" type="car" route="r_SN_mid_W" depart="109.66"/>
+  <vehicle id="tv17" type="car" route="r_SN_left" depart="116.61"/>
+  <vehicle id="tv18" type="car" route="r_SN_right" depart="126.13"/>
+  <vehicle id="tv19" type="police" route="r_NS_mid_W" depart="127.21"/>
+  <vehicle id="tv20" type="car" route="r_SN_right" depart="130.80"/>
+  <vehicle id="tv21" type="firetruck" route="r_WE_top" depart="137.60"/>
+  <vehicle id="tv22" type="police" route="r_EW_bot" depart="146.12"/>
+  <vehicle id="tv23" type="car" route="r_EW_bot" depart="148.92"/>
+  <vehicle id="tv24" type="firetruck" route="r_EW_top" depart="157.13"/>
+  <vehicle id="tv25" type="car" route="r_SN_right" depart="163.95"/>
+  <vehicle id="tv26" type="car" route="r_WE_top" depart="167.96"/>
+  <vehicle id="tv27" type="ambulance" route="r_SN_mid_W" depart="178.92"/>
+  <vehicle id="tv28" type="car" route="r_WE_top" depart="180.13"/>
+  <vehicle id="tv29" type="ambulance" route="r_WE_bot" depart="182.78"/>
+  <vehicle id="tv30" type="car" route="r_NS_mid_W" depart="184.59"/>
+  <vehicle id="tv31" type="car" route="r_NS_left" depart="195.04"/>
+  <vehicle id="tv32" type="car" route="r_SN_mid_E" depart="196.87"/>
+  <vehicle id="tv33" type="car" route="r_SN_mid_E" depart="197.94"/>
+  <vehicle id="tv34" type="police" route="r_WE_bot" depart="201.57"/>
+  <vehicle id="tv35" type="car" route="r_NS_right" depart="211.04"/>
+  <vehicle id="tv36" type="ambulance" route="r_EW_bot" depart="212.45"/>
+  <vehicle id="tv37" type="car" route="r_NS_mid_W" depart="216.70"/>
+  <vehicle id="tv38" type="car" route="r_EW_bot" depart="230.91"/>
+  <vehicle id="tv39" type="car" route="r_SN_left" depart="239.09"/>
+  <vehicle id="tv40" type="car" route="r_SN_left" depart="244.98"/>
+  <vehicle id="tv41" type="car" route="r_EW_top" depart="260.06"/>
+  <vehicle id="tv42" type="car" route="r_SN_left" depart="263.17"/>
+  <vehicle id="tv43" type="firetruck" route="r_EW_top" depart="269.91"/>
+  <vehicle id="tv44" type="ambulance" route="r_NS_left" depart="278.01"/>
+  <vehicle id="tv45" type="car" route="r_SN_mid_E" depart="286.58"/>
+  <vehicle id="tv46" type="car" route="r_EW_top" depart="294.44"/>
+  <vehicle id="tv47" type="car" route="r_SN_left" depart="299.73"/>
+  <vehicle id="tv48" type="car" route="r_SN_right" depart="306.59"/>
+  <vehicle id="tv49" type="car" route="r_SN_right" depart="313.53"/>
+  <vehicle id="tv50" type="car" route="r_SN_left" depart="319.02"/>
+  <vehicle id="tv51" type="car" route="r_NS_mid_W" depart="320.26"/>
+  <vehicle id="tv52" type="car" route="r_SN_mid_W" depart="321.44"/>
+  <vehicle id="tv53" type="ambulance" route="r_NS_left" depart="330.30"/>
+  <vehicle id="tv54" type="car" route="r_EW_top" depart="333.47"/>
+  <vehicle id="tv55" type="car" route="r_EW_bot" depart="344.92"/>
+  <vehicle id="tv56" type="car" route="r_SN_right" depart="352.30"/>
+  <vehicle id="tv57" type="car" route="r_NS_mid_W" depart="360.30"/>
+  <vehicle id="tv58" type="car" route="r_NS_mid_W" depart="364.94"/>
+  <vehicle id="tv59" type="car" route="r_EW_bot" depart="365.94"/>
+  <vehicle id="tv60" type="car" route="r_SN_mid_E" depart="371.82"/>
+  <vehicle id="tv61" type="car" route="r_NS_left" depart="374.61"/>
+  <vehicle id="tv62" type="car" route="r_EW_top" depart="383.37"/>
+  <vehicle id="tv63" type="car" route="r_SN_left" depart="388.02"/>
+  <vehicle id="tv64" type="firetruck" route="r_NS_right" depart="396.62"/>
+  <vehicle id="tv65" type="car" route="r_SN_mid_E" depart="407.15"/>
+  <vehicle id="tv66" type="car" route="r_SN_left" depart="411.40"/>
+  <vehicle id="tv67" type="car" route="r_SN_right" depart="420.49"/>
+  <vehicle id="tv68" type="car" route="r_SN_right" depart="433.36"/>
+  <vehicle id="tv69" type="car" route="r_SN_right" depart="444.77"/>
+  <vehicle id="tv70" type="police" route="r_WE_bot" depart="453.34"/>
+  <vehicle id="tv71" type="car" route="r_SN_left" depart="455.63"/>
+  <vehicle id="tv72" type="car" route="r_SN_mid_W" depart="464.66"/>
+  <vehicle id="tv73" type="car" route="r_SN_right" depart="475.13"/>
+  <vehicle id="tv74" type="car" route="r_SN_right" depart="480.70"/>
+  <vehicle id="tv75" type="car" route="r_NS_mid_W" depart="482.04"/>
+  <vehicle id="tv76" type="car" route="r_NS_left" depart="483.11"/>
+  <vehicle id="tv77" type="car" route="r_EW_top" depart="486.46"/>
+  <vehicle id="tv78" type="car" route="r_WE_bot" depart="493.58"/>
+  <vehicle id="tv79" type="car" route="r_NS_right" depart="498.52"/>
+  <vehicle id="tv80" type="firetruck" route="r_SN_left" depart="501.78"/>
+  <vehicle id="tv81" type="police" route="r_WE_top" depart="511.13"/>
+  <vehicle id="tv82" type="police" route="r_NS_mid_W" depart="518.32"/>
+  <vehicle id="tv83" type="car" route="r_WE_bot" depart="523.97"/>
+  <vehicle id="tv84" type="car" route="r_NS_left" depart="530.66"/>
+  <vehicle id="tv85" type="car" route="r_NS_right" depart="539.79"/>
+  <vehicle id="tv86" type="car" route="r_NS_left" depart="558.26"/>
+  <vehicle id="tv87" type="car" route="r_NS_mid_W" depart="562.73"/>
+  <vehicle id="tv88" type="car" route="r_WE_top" depart="566.82"/>
+  <vehicle id="tv89" type="car" route="r_EW_bot" depart="576.02"/>
+  <vehicle id="tv90" type="car" route="r_SN_right" depart="582.04"/>
+  <vehicle id="tv91" type="car" route="r_WE_bot" depart="596.45"/>
+</routes>
